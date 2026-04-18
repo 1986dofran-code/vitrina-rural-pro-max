@@ -1,0 +1,8 @@
+<svg width="640" height="400" viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="640" height="400" rx="28" fill="#A04D52"/>
+<circle cx="530" cy="76" r="42" fill="#FFFFFF" fill-opacity="0.08"/>
+<circle cx="112" cy="92" r="62" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="48" y="56" width="544" height="288" rx="24" fill="#0D1C2C" fill-opacity="0.22" stroke="#FFFFFF" stroke-opacity="0.12"/>
+<circle cx="196" cy="178" r="52" fill="#FFD166"/><circle cx="318" cy="178" r="52" fill="#39C58D"/><circle cx="440" cy="178" r="52" fill="#F4F7FB" fill-opacity="0.85"/><rect x="152" y="254" width="336" height="20" rx="10" fill="#F4F7FB" fill-opacity="0.55"/>
+<text x="48" y="372" fill="#F4F7FB" font-family="Arial, sans-serif" font-size="32" font-weight="700">Festival cultural</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="640" height="400" viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="640" height="400" rx="28" fill="#2A6946"/>
+<circle cx="530" cy="76" r="42" fill="#FFFFFF" fill-opacity="0.08"/>
+<circle cx="112" cy="92" r="62" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="48" y="56" width="544" height="288" rx="24" fill="#0D1C2C" fill-opacity="0.22" stroke="#FFFFFF" stroke-opacity="0.12"/>
+<rect x="118" y="214" width="404" height="86" rx="18" fill="#6B4423"/><path d="M182 236C176 194 194 160 224 132" stroke="#39C58D" stroke-width="14" stroke-linecap="round"/><path d="M224 132C242 162 244 190 238 224" stroke="#39C58D" stroke-width="14" stroke-linecap="round"/><path d="M308 236C302 194 320 160 350 132" stroke="#39C58D" stroke-width="14" stroke-linecap="round"/><path d="M350 132C368 162 370 190 364 224" stroke="#39C58D" stroke-width="14" stroke-linecap="round"/><path d="M434 236C428 194 446 160 476 132" stroke="#39C58D" stroke-width="14" stroke-linecap="round"/><path d="M476 132C494 162 496 190 490 224" stroke="#39C58D" stroke-width="14" stroke-linecap="round"/>
+<text x="48" y="372" fill="#F4F7FB" font-family="Arial, sans-serif" font-size="32" font-weight="700">Huerta escolar</text>
+</svg>

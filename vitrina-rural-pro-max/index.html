@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vitrina Rural Plus: proyecto web interactivo para portafolio estudiantil, con filtros, búsqueda, modal, estadísticas y formulario validado." />
+  <title>Vitrina Rural Plus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a href="#inicio" class="brand">
+        <span class="brand__mark">VR+</span>
+        <div>
+          <strong>Vitrina Rural Plus</strong>
+          <small>Proyecto de portafolio web</small>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#estadisticas">Impacto</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero__content">
+          <span class="badge">Semana 7 · Modificación, personalización y ajuste</span>
+          <h1>Una vitrina digital lista para estudiar, personalizar, ejecutar y mostrar en GitHub.</h1>
+          <p>
+            Este proyecto fue diseñado para que los estudiantes no solo vean código, sino que lo entiendan,
+            lo modifiquen, lo prueben y lo conviertan en una pieza sólida de portafolio.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#catalogo" class="btn btn--primary">Explorar catálogo</a>
+            <a href="#docs" class="btn btn--ghost">Ver guía técnica</a>
+          </div>
+
+          <ul class="hero__features">
+            <li>HTML semántico y organizado</li>
+            <li>CSS moderno, responsive y editable</li>
+            <li>JavaScript con filtros, modal y validación</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-card glass">
+            <h2>Panel rápido</h2>
+            <div class="hero-stats">
+              <article>
+                <strong id="statProducts">0</strong>
+                <span>Iniciativas</span>
+              </article>
+              <article>
+                <strong id="statCategories">0</strong>
+                <span>Categorías</span>
+              </article>
+              <article>
+                <strong id="statEvents">4</strong>
+                <span>Eventos</span>
+              </article>
+            </div>
+            <p>
+              Personaliza tarjetas, cambia colores, reemplaza datos y adapta el diseño a tu contexto real:
+              cafetería, feria campesina, restaurante, emprendimiento o institución.
+            </p>
+          </div>
+          <img src="img/hero-illustration.svg" alt="Ilustración de una vitrina digital rural" class="hero__image" />
+        </div>
+      </section>
+
+      <section class="section" id="catalogo">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Catálogo interactivo</span>
+            <h2>Explora iniciativas destacadas</h2>
+            <p>Usa el buscador y los filtros para navegar por productos, servicios y experiencias.</p>
+          </div>
+          <div class="search-panel glass">
+            <label for="searchInput" class="visually-hidden">Buscar iniciativas</label>
+            <input type="search" id="searchInput" placeholder="Buscar por nombre o categoría..." />
+            <select id="categoryFilter" aria-label="Filtrar por categoría">
+              <option value="all">Todas las categorías</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="chips" id="chipContainer"></div>
+        <div class="cards-grid" id="cardsGrid"></div>
+        <p class="empty-state hidden" id="emptyState">No se encontraron resultados. Cambia el filtro o escribe otra búsqueda.</p>
+      </section>
+
+      <section class="section section--accent" id="estadisticas">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Impacto visual</span>
+            <h2>Indicadores del proyecto</h2>
+            <p>Estas tarjetas muestran cómo presentar información importante de manera clara y atractiva.</p>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric glass">
+            <span>Comunidades vinculadas</span>
+            <strong data-counter="12">0</strong>
+            <p>Ejemplo de dato editable para adaptar el proyecto a una institución o emprendimiento.</p>
+          </article>
+          <article class="metric glass">
+            <span>Productos visibles</span>
+            <strong data-counter="48">0</strong>
+            <p>Muestra cómo integrar información dinámica con una presentación más profesional.</p>
+          </article>
+          <article class="metric glass">
+            <span>Usuarios alcanzados</span>
+            <strong data-counter="320">0</strong>
+            <p>Útil para dar sensación de proyecto real y practicar componentes informativos.</p>
+          </article>
+          <article class="metric glass">
+            <span>Diseño adaptable</span>
+            <strong>100%</strong>
+            <p>La interfaz responde a celular, tableta y computador sin necesidad de backend.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="agenda">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Agenda del territorio</span>
+            <h2>Próximos eventos</h2>
+            <p>Ejemplo de cronograma listo para adaptar a una feria, restaurante, cafetería o proyecto institucional.</p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item">
+            <span class="timeline__date">12 Ago</span>
+            <div>
+              <h3>Feria de productos artesanales</h3>
+              <p>Espacio para mostrar emprendimientos, alimentos y soluciones creadas por la comunidad.</p>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__date">16 Ago</span>
+            <div>
+              <h3>Taller de fotografía para catálogo</h3>
+              <p>Aprende a preparar imágenes más atractivas para tarjetas, banners y portafolios web.</p>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__date">21 Ago</span>
+            <div>
+              <h3>Demostración de proyecto estudiantil</h3>
+              <p>Presentación de repositorios, README, evidencias de pruebas y explicación de mejoras.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section docs-section" id="docs">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Guía incluida</span>
+            <h2>Qué trae este proyecto</h2>
+            <p>La carpeta también incluye una mini guía para que el estudiante sepa qué modificar y cómo probar.</p>
+          </div>
+        </div>
+
+        <div class="docs-grid">
+          <article class="doc-card glass">
+            <h3>README profesional</h3>
+            <p>Explica objetivo, tecnologías, estructura, funcionalidades y pasos de ejecución.</p>
+          </article>
+          <article class="doc-card glass">
+            <h3>Guía de mejora</h3>
+            <p>Incluye ideas de personalización, lista de cambios sugeridos y checklist técnico.</p>
+          </article>
+          <article class="doc-card glass">
+            <h3>Proyecto listo para GitHub</h3>
+            <p>Las carpetas están organizadas para que se vea más serio, claro y defendible.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contacto">
+        <div class="contact-layout">
+          <div>
+            <span class="eyebrow">Contacto y validación</span>
+            <h2>Formulario con validación en JavaScript</h2>
+            <p>
+              Esta sección permite practicar manejo del DOM, captura de datos, mensajes de error,
+              confirmación de envío y revisión en consola.
+            </p>
+            <ul class="contact-points">
+              <li>Valida nombre, correo, teléfono y categoría.</li>
+              <li>Muestra mensajes claros al usuario.</li>
+              <li>Es fácil de adaptar a inscripciones, pedidos o reservas.</li>
+            </ul>
+          </div>
+
+          <form class="contact-form glass" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">Nombre completo</label>
+              <input type="text" id="name" name="name" placeholder="Escribe tu nombre" />
+              <small class="error" id="errorName"></small>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="nombre@correo.com" />
+              <small class="error" id="errorEmail"></small>
+            </div>
+
+            <div class="form-row two-columns">
+              <div>
+                <label for="phone">Teléfono</label>
+                <input type="tel" id="phone" name="phone" placeholder="3001234567" />
+                <small class="error" id="errorPhone"></small>
+              </div>
+              <div>
+                <label for="interest">Interés principal</label>
+                <select id="interest" name="interest">
+                  <option value="">Selecciona una opción</option>
+                  <option value="productos">Productos</option>
+                  <option value="servicios">Servicios</option>
+                  <option value="eventos">Eventos</option>
+                  <option value="alianzas">Alianzas</option>
+                </select>
+                <small class="error" id="errorInterest"></small>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="4" placeholder="Cuéntanos qué deseas adaptar o mejorar en este proyecto"></textarea>
+              <small class="error" id="errorMessage"></small>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Enviar solicitud</button>
+            <p class="form-success hidden" id="formSuccess">Formulario enviado correctamente. Revisa la consola para ver los datos simulados.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Vitrina Rural Plus</strong>
+        <p>Proyecto base premium para práctica, mejora y portafolio estudiantil.</p>
+      </div>
+      <div>
+        <span>Archivos incluidos</span>
+        <p>index.html · styles.css · app.js · data.js · README · guía técnica</p>
+      </div>
+      <div>
+        <span>Listo para adaptar</span>
+        <p>Cafetería, tienda, restaurante, feria, turismo, emprendimiento o institución.</p>
+      </div>
+    </footer>
+  </div>
+
+  <dialog class="modal" id="detailModal">
+    <button class="modal__close" id="closeModal" aria-label="Cerrar detalle">×</button>
+    <div class="modal__content" id="modalContent"></div>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
