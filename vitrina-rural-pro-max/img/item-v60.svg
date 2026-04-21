@@ -1,0 +1,26 @@
+<svg width="640" height="400" viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#241612"/>
+    <stop offset="1" stop-color="#5B3627"/>
+  </linearGradient>
+</defs>
+<rect width="640" height="400" rx="28" fill="url(#bg)"/>
+<circle cx="532" cy="74" r="42" fill="#F6DDC1" fill-opacity="0.08"/>
+<circle cx="110" cy="90" r="58" fill="#D59A63" fill-opacity="0.1"/>
+<rect x="48" y="56" width="544" height="288" rx="24" fill="#1A100C" fill-opacity="0.22" stroke="#F6DDC1" stroke-opacity="0.12"/>
+<path d="M252 118H388L350 158H290L252 118Z" fill="#F6DDC1" fill-opacity="0.86"/>
+<rect x="272" y="158" width="96" height="52" rx="8" fill="#F6DDC1" fill-opacity="0.12" stroke="#F6DDC1" stroke-opacity="0.18"/>
+<path d="M284 174H356" stroke="#D59A63" stroke-width="7" stroke-linecap="round"/>
+<path d="M284 188H340" stroke="#D59A63" stroke-width="7" stroke-linecap="round"/>
+<rect x="236" y="210" width="168" height="90" rx="20" fill="#F6DDC1" fill-opacity="0.1" stroke="#F6DDC1" stroke-opacity="0.14"/>
+<path d="M272 240C272 225 284 214 299 214H341C356 214 368 225 368 240V276C368 289 358 300 345 300H295C282 300 272 289 272 276V240Z" fill="#FFF8F2"/>
+<path d="M344 246H360C372 246 382 256 382 268C382 280 372 290 360 290H344" stroke="#FFF8F2" stroke-width="10" stroke-linecap="round"/>
+<path d="M300 220C304 210 310 204 320 200" stroke="#D59A63" stroke-width="5" stroke-linecap="round"/>
+<path d="M322 220C326 210 332 204 342 200" stroke="#D59A63" stroke-width="5" stroke-linecap="round"/>
+<path d="M318 212V296" stroke="#5B3627" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<circle cx="452" cy="188" r="54" fill="#F6DDC1" fill-opacity="0.08" stroke="#F6DDC1" stroke-opacity="0.12"/>
+<path d="M426 218C426 188 438 166 452 166C466 166 478 188 478 218" stroke="#F6DDC1" stroke-width="6" stroke-linecap="round"/>
+<path d="M436 214H468" stroke="#D9C6B8" stroke-opacity="0.8" stroke-width="8" stroke-linecap="round"/>
+<text x="48" y="360" fill="#F6DDC1" font-family="Arial, sans-serif" font-size="28" font-weight="700">V60 DE ORIGEN</text>
+</svg>

@@ -1,8 +1,14 @@
 <svg width="640" height="400" viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="640" height="400" rx="28" fill="#6B4423"/>
-<circle cx="530" cy="76" r="42" fill="#FFFFFF" fill-opacity="0.08"/>
-<circle cx="112" cy="92" r="62" fill="#FFFFFF" fill-opacity="0.08"/>
-<rect x="48" y="56" width="544" height="288" rx="24" fill="#0D1C2C" fill-opacity="0.22" stroke="#FFFFFF" stroke-opacity="0.12"/>
-<rect x="88" y="112" width="110" height="140" rx="24" fill="#FFD166"/><rect x="112" y="86" width="62" height="32" rx="16" fill="#FFD166"/><rect x="248" y="122" width="196" height="18" rx="9" fill="#F4F7FB" fill-opacity="0.85"/><rect x="248" y="154" width="124" height="14" rx="7" fill="#F4F7FB" fill-opacity="0.45"/><rect x="248" y="226" width="236" height="18" rx="9" fill="#39C58D" fill-opacity="0.8"/>
-<text x="48" y="372" fill="#F4F7FB" font-family="Arial, sans-serif" font-size="32" font-weight="700">Café artesanal</text>
+<rect width="640" height="400" rx="28" fill="#7A4A2C"/>
+<circle cx="530" cy="76" r="42" fill="#FFE0B6" fill-opacity="0.08"/>
+<circle cx="112" cy="92" r="62" fill="#FFE0B6" fill-opacity="0.08"/>
+<rect x="48" y="56" width="544" height="288" rx="24" fill="#1B100C" fill-opacity="0.22" stroke="#FFE0B6" stroke-opacity="0.12"/>
+<path d="M184 138C184 124 195 113 209 113H279C293 113 304 124 304 138V226C304 250 284 270 260 270H228C204 270 184 250 184 226V138Z" fill="#FFE0B6"/>
+<path d="M304 155H330C350 155 366 171 366 191C366 211 350 227 330 227H304" stroke="#FFE0B6" stroke-width="16" stroke-linecap="round"/>
+<path d="M226 92C218 84 218 76 226 68" stroke="#F2A35A" stroke-width="6" stroke-linecap="round"/>
+<path d="M256 92C248 84 248 76 256 68" stroke="#F2A35A" stroke-width="6" stroke-linecap="round"/>
+<path d="M286 92C278 84 278 76 286 68" stroke="#F2A35A" stroke-width="6" stroke-linecap="round"/>
+<rect x="188" y="280" width="116" height="18" rx="9" fill="#F2A35A"/>
+<rect x="186" y="306" width="236" height="14" rx="7" fill="#FFE0B6" fill-opacity="0.52"/>
+<text x="48" y="372" fill="#FFE0B6" font-family="Arial, sans-serif" font-size="30" font-weight="700">CAFE DE ESPECIALIDAD</text>
 </svg>

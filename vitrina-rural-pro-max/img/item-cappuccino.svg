@@ -1,0 +1,31 @@
+<svg width="640" height="400" viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#362015"/>
+    <stop offset="1" stop-color="#7A4A2C"/>
+  </linearGradient>
+  <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#FFF8F2"/>
+    <stop offset="1" stop-color="#E8D4BF"/>
+  </linearGradient>
+</defs>
+<rect width="640" height="400" rx="28" fill="url(#bg)"/>
+<circle cx="532" cy="74" r="42" fill="#F6DDC1" fill-opacity="0.08"/>
+<circle cx="110" cy="90" r="58" fill="#F6DDC1" fill-opacity="0.08"/>
+<rect x="48" y="56" width="544" height="288" rx="24" fill="#1A100C" fill-opacity="0.22" stroke="#F6DDC1" stroke-opacity="0.12"/>
+<rect x="132" y="122" width="196" height="184" rx="24" fill="#F6DDC1" fill-opacity="0.08" stroke="#F6DDC1" stroke-opacity="0.12"/>
+<path d="M176 160C176 144 189 131 205 131H227C243 131 256 144 256 160V214C256 238 236 258 212 258H200C180 258 164 242 164 222V160H176Z" fill="url(#cup)"/>
+<path d="M256 170H272C289 170 302 183 302 200C302 217 289 230 272 230H256" stroke="#FFF8F2" stroke-width="12" stroke-linecap="round"/>
+<path d="M182 166C192 154 201 150 216 150C231 150 240 154 250 166" stroke="#5A3728" stroke-width="5" stroke-linecap="round"/>
+<path d="M188 184C198 172 207 168 216 168C225 168 234 172 244 184" stroke="#D59A63" stroke-width="5" stroke-linecap="round"/>
+<path d="M196 202C204 192 210 188 216 188C222 188 228 192 236 202" stroke="#F6DDC1" stroke-width="5" stroke-linecap="round"/>
+<path d="M216 258V274" stroke="#D9C6B8" stroke-opacity="0.8" stroke-width="6" stroke-linecap="round"/>
+<rect x="360" y="118" width="168" height="196" rx="24" fill="#1A100C" fill-opacity="0.26" stroke="#F6DDC1" stroke-opacity="0.1"/>
+<circle cx="444" cy="192" r="48" fill="#F6DDC1" fill-opacity="0.08" stroke="#D59A63" stroke-opacity="0.4"/>
+<path d="M444 150C426 170 420 188 420 206C420 227 431 240 444 240C457 240 468 227 468 206C468 188 462 170 444 150Z" fill="#F6DDC1" fill-opacity="0.9"/>
+<path d="M426 196C431 188 438 184 444 184C450 184 457 188 462 196" stroke="#D59A63" stroke-width="5" stroke-linecap="round"/>
+<path d="M432 210C438 204 442 202 444 202C446 202 450 204 456 210" stroke="#D59A63" stroke-width="5" stroke-linecap="round"/>
+<path d="M446 142C440 132 440 126 446 118" stroke="#F6DDC1" stroke-width="5" stroke-linecap="round"/>
+<path d="M460 142C454 132 454 126 460 118" stroke="#F6DDC1" stroke-width="5" stroke-linecap="round"/>
+<text x="48" y="360" fill="#F6DDC1" font-family="Arial, sans-serif" font-size="28" font-weight="700">CAPPUCCINO DE VAINILLA</text>
+</svg>

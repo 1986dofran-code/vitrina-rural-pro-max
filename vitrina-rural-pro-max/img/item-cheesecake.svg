@@ -1,0 +1,23 @@
+<svg width="640" height="400" viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#4B2B3A"/>
+    <stop offset="1" stop-color="#7A4A2C"/>
+  </linearGradient>
+</defs>
+<rect width="640" height="400" rx="28" fill="url(#bg)"/>
+<circle cx="532" cy="74" r="42" fill="#F6DDC1" fill-opacity="0.08"/>
+<circle cx="110" cy="90" r="58" fill="#F6DDC1" fill-opacity="0.08"/>
+<rect x="48" y="56" width="544" height="288" rx="24" fill="#1A100C" fill-opacity="0.22" stroke="#F6DDC1" stroke-opacity="0.12"/>
+<path d="M230 276L286 168H362L418 276H230Z" fill="#FFF8F2"/>
+<path d="M252 256L293 184H347L388 256H252Z" fill="#F6DDC1"/>
+<path d="M258 276H412C412 292 399 304 383 304H287C271 304 258 292 258 276Z" fill="#D59A63"/>
+<rect x="278" y="152" width="84" height="18" rx="9" fill="#F6DDC1" fill-opacity="0.9"/>
+<circle cx="310" cy="220" r="10" fill="#D59A63"/>
+<circle cx="336" cy="204" r="10" fill="#D59A63"/>
+<circle cx="364" cy="224" r="10" fill="#D59A63"/>
+<path d="M226 304H416" stroke="#F6DDC1" stroke-opacity="0.72" stroke-width="10" stroke-linecap="round"/>
+<path d="M454 176C446 168 446 160 454 152" stroke="#F6DDC1" stroke-width="5" stroke-linecap="round"/>
+<path d="M472 176C464 168 464 160 472 152" stroke="#F6DDC1" stroke-width="5" stroke-linecap="round"/>
+<text x="48" y="360" fill="#F6DDC1" font-family="Arial, sans-serif" font-size="28" font-weight="700">CHEESECAKE DE FRUTOS ROJOS</text>
+</svg>

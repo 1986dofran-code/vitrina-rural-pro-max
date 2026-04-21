@@ -1,0 +1,20 @@
+<svg width="640" height="400" viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#5A3728"/>
+    <stop offset="1" stop-color="#8A5630"/>
+  </linearGradient>
+</defs>
+<rect width="640" height="400" rx="28" fill="url(#bg)"/>
+<circle cx="532" cy="74" r="42" fill="#F6DDC1" fill-opacity="0.08"/>
+<circle cx="110" cy="90" r="58" fill="#F6DDC1" fill-opacity="0.08"/>
+<rect x="48" y="56" width="544" height="288" rx="24" fill="#1A100C" fill-opacity="0.22" stroke="#F6DDC1" stroke-opacity="0.12"/>
+<ellipse cx="320" cy="220" rx="178" ry="82" fill="#F6DDC1" fill-opacity="0.08"/>
+<path d="M224 234C224 188 262 152 310 152C334 152 354 160 370 174C382 160 400 152 424 152C472 152 510 188 510 234C510 274 481 304 446 304H288C253 304 224 274 224 234Z" fill="#D59A63"/>
+<path d="M258 232C258 206 280 186 306 186C320 186 334 192 344 202C352 192 366 186 380 186C406 186 428 206 428 232C428 254 412 272 392 278H284C269 274 258 254 258 232Z" fill="#EEC07B"/>
+<path d="M286 176C302 160 324 154 344 160" stroke="#8A5630" stroke-width="9" stroke-linecap="round"/>
+<path d="M350 160C370 154 392 160 408 176" stroke="#8A5630" stroke-width="9" stroke-linecap="round"/>
+<path d="M270 250C304 228 336 220 372 222C400 224 424 236 444 252" stroke="#8A5630" stroke-opacity="0.36" stroke-width="8" stroke-linecap="round"/>
+<path d="M244 304H396" stroke="#F6DDC1" stroke-opacity="0.7" stroke-width="10" stroke-linecap="round"/>
+<text x="48" y="360" fill="#F6DDC1" font-family="Arial, sans-serif" font-size="28" font-weight="700">CROISSANT DE ALMENDRA</text>
+</svg>

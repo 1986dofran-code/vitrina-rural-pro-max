@@ -1,37 +1,36 @@
-# Guía de mejoras y estudio
+# Guía de mejoras
 
 ## Qué revisar primero
-1. Abre `index.html` y reconoce la estructura general.
-2. Observa cómo `styles.css` controla colores, tarjetas, botones y diseño responsive.
-3. Revisa `app.js` para entender los filtros, el modal y el formulario.
-4. Mira `data/catalog.js` para identificar de dónde salen las tarjetas del catálogo.
+1. Abre `index.html` y reconoce la estructura general de la cafetería.
+2. Observa cómo `css/styles.css` controla la paleta, el ritmo visual y el comportamiento responsive.
+3. Revisa `js/app.js` para entender los filtros, el modal y el formulario de reservas.
+4. Mira `data/catalog.js` para ver de dónde salen las tarjetas del menú.
 
-## Cambios recomendados para sorprender en la entrega
-- Crear una nueva categoría y agregar más tarjetas.
-- Cambiar completamente el enfoque del proyecto: por ejemplo, a cafetería o restaurante.
-- Personalizar la sección de agenda con eventos reales.
-- Mejorar el formulario para que recoja datos más acordes al proyecto.
-- Cambiar la paleta de colores y la tipografía visual.
-- Agregar más indicadores en el bloque de estadísticas.
+## Cambios recomendados
+- Ajustar el nombre, logo y mensajes de la cafetería.
+- Reemplazar o ampliar las tarjetas del menú.
+- Cambiar la paleta global en `:root` dentro de `css/styles.css`.
+- Ajustar la validación del formulario en `js/app.js`.
+- Sustituir las imágenes PNG por fotos o gráficos propios.
+- Reordenar la galería visual si agregas más imágenes.
 
 ## Evidencias sugeridas
-- captura de la página principal;
-- captura del catálogo filtrado;
-- captura del formulario funcionando;
-- captura de la consola sin errores.
+- captura del hero;
+- captura del menú filtrado;
+- captura del modal con detalle;
+- captura del formulario validado.
 
 ## Checklist técnico
 - [ ] El sitio abre sin errores visuales graves.
 - [ ] El menú responsive funciona.
-- [ ] El buscador sí filtra tarjetas.
+- [ ] El buscador sí filtra productos.
 - [ ] El modal muestra información correcta.
 - [ ] El formulario valida datos.
 - [ ] La consola no muestra errores de JavaScript.
-- [ ] El README fue editado por el estudiante.
 
-## Ideas de mejora profesional
-- agregar modo oscuro/claro;
-- guardar favoritos con localStorage;
-- crear una segunda página `detalle.html`;
-- integrar un carrusel;
-- conectar el formulario con Firebase en una versión futura.
+## Siguiente nivel
+- agregar una galería de fotos reales;
+- incluir testimonios de clientes;
+- conectar pedidos con WhatsApp;
+- crear sección de ubicación y horario;
+- preparar una versión clara y otra oscura.

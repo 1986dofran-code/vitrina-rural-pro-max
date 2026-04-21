@@ -1,8 +1,14 @@
 <svg width="640" height="400" viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="640" height="400" rx="28" fill="#235C4E"/>
-<circle cx="530" cy="76" r="42" fill="#FFFFFF" fill-opacity="0.08"/>
-<circle cx="112" cy="92" r="62" fill="#FFFFFF" fill-opacity="0.08"/>
-<rect x="48" y="56" width="544" height="288" rx="24" fill="#0D1C2C" fill-opacity="0.22" stroke="#FFFFFF" stroke-opacity="0.12"/>
-<path d="M132 282C188 184 252 160 312 140C404 108 466 128 520 188" stroke="#FFD166" stroke-width="20" stroke-linecap="round"/><circle cx="164" cy="248" r="30" fill="#39C58D"/><circle cx="486" cy="182" r="30" fill="#F4F7FB" fill-opacity="0.8"/><rect x="226" y="226" width="188" height="18" rx="9" fill="#F4F7FB" fill-opacity="0.65"/>
-<text x="48" y="372" fill="#F4F7FB" font-family="Arial, sans-serif" font-size="32" font-weight="700">Ruta ecológica</text>
+<rect width="640" height="400" rx="28" fill="#5B3627"/>
+<circle cx="540" cy="78" r="42" fill="#FFE0B6" fill-opacity="0.08"/>
+<circle cx="108" cy="94" r="58" fill="#F2A35A" fill-opacity="0.10"/>
+<rect x="48" y="56" width="544" height="288" rx="24" fill="#1B100C" fill-opacity="0.22" stroke="#FFE0B6" stroke-opacity="0.12"/>
+<rect x="112" y="116" width="416" height="150" rx="30" fill="#F2A35A" fill-opacity="0.16" stroke="#FFE0B6" stroke-opacity="0.14"/>
+<path d="M160 214C160 176 189 146 228 146H412C451 146 480 176 480 214V228H160V214Z" fill="#FFE0B6" fill-opacity="0.82"/>
+<path d="M196 146C196 128 213 114 234 114H406C427 114 444 128 444 146V150H196V146Z" fill="#F2A35A"/>
+<circle cx="320" cy="203" r="52" fill="#5B3627" fill-opacity="0.12" stroke="#5B3627" stroke-opacity="0.28" stroke-width="10"/>
+<circle cx="320" cy="203" r="24" fill="#5B3627" fill-opacity="0.1"/>
+<path d="M256 236H384" stroke="#5B3627" stroke-opacity="0.45" stroke-width="8" stroke-linecap="round"/>
+<rect x="184" y="270" width="272" height="22" rx="11" fill="#FFE0B6" fill-opacity="0.72"/>
+<text x="48" y="372" fill="#FFE0B6" font-family="Arial, sans-serif" font-size="30" font-weight="700">RESTAURANTE</text>
 </svg>

@@ -1,0 +1,47 @@
+<svg width="800" height="520" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="80" y1="40" x2="720" y2="480" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#1E120D"/>
+    <stop offset="1" stop-color="#4A2B1F"/>
+  </linearGradient>
+  <linearGradient id="window" x1="120" y1="120" x2="280" y2="340" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#F6DDC1" stop-opacity="0.8"/>
+    <stop offset="1" stop-color="#D59A63" stop-opacity="0.1"/>
+  </linearGradient>
+  <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#FFF8F2"/>
+    <stop offset="1" stop-color="#E9D4BF"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000000" flood-opacity="0.28"/>
+  </filter>
+</defs>
+<rect width="800" height="520" rx="36" fill="url(#bg)"/>
+<circle cx="118" cy="96" r="54" fill="#D59A63" fill-opacity="0.16"/>
+<circle cx="694" cy="96" r="44" fill="#F6DDC1" fill-opacity="0.12"/>
+<circle cx="668" cy="414" r="58" fill="#8B5A46" fill-opacity="0.18"/>
+<rect x="56" y="64" width="688" height="392" rx="30" fill="#1A100C" fill-opacity="0.22" stroke="#F6DDC1" stroke-opacity="0.12"/>
+<rect x="84" y="90" width="280" height="340" rx="26" fill="#2A1711" filter="url(#shadow)"/>
+<rect x="112" y="118" width="224" height="240" rx="20" fill="url(#window)"/>
+<path d="M134 146H314" stroke="#FFF8F2" stroke-opacity="0.36" stroke-width="8" stroke-linecap="round"/>
+<path d="M134 178H280" stroke="#FFF8F2" stroke-opacity="0.24" stroke-width="8" stroke-linecap="round"/>
+<path d="M134 214H244" stroke="#FFF8F2" stroke-opacity="0.18" stroke-width="8" stroke-linecap="round"/>
+<rect x="370" y="108" width="300" height="120" rx="24" fill="#2A1711" stroke="#F6DDC1" stroke-opacity="0.1"/>
+<rect x="394" y="132" width="120" height="16" rx="8" fill="#F6DDC1"/>
+<rect x="394" y="162" width="164" height="10" rx="5" fill="#D9C6B8" fill-opacity="0.72"/>
+<rect x="394" y="182" width="124" height="10" rx="5" fill="#D9C6B8" fill-opacity="0.5"/>
+<rect x="370" y="248" width="154" height="132" rx="22" fill="#F6DDC1" fill-opacity="0.1" stroke="#F6DDC1" stroke-opacity="0.14"/>
+<path d="M408 324C408 300 424 284 446 284C468 284 484 300 484 324C484 338 476 350 462 356H430C416 350 408 338 408 324Z" fill="url(#cup)" stroke="#E7D1B8" stroke-width="5"/>
+<path d="M484 300H498C511 300 522 311 522 324C522 337 511 348 498 348H484" stroke="#F6DDC1" stroke-width="10" stroke-linecap="round"/>
+<path d="M438 284C438 272 445 265 456 261" stroke="#D59A63" stroke-width="6" stroke-linecap="round"/>
+<path d="M456 284C456 271 463 263 474 259" stroke="#D59A63" stroke-width="6" stroke-linecap="round"/>
+<path d="M608 266C608 250 620 238 636 238C652 238 664 250 664 266V338C664 349 655 358 644 358H620C609 358 600 349 600 338V266Z" fill="#F6DDC1" fill-opacity="0.1" stroke="#F6DDC1" stroke-opacity="0.14"/>
+<path d="M614 288H658" stroke="#D59A63" stroke-width="10" stroke-linecap="round"/>
+<path d="M614 316H646" stroke="#D9C6B8" stroke-opacity="0.8" stroke-width="10" stroke-linecap="round"/>
+<path d="M615 244C608 234 608 228 615 220" stroke="#F6DDC1" stroke-width="5" stroke-linecap="round"/>
+<path d="M630 244C623 234 623 228 630 220" stroke="#F6DDC1" stroke-width="5" stroke-linecap="round"/>
+<path d="M645 244C638 234 638 228 645 220" stroke="#F6DDC1" stroke-width="5" stroke-linecap="round"/>
+<rect x="112" y="382" width="192" height="16" rx="8" fill="#D59A63"/>
+<text x="110" y="430" fill="#F6DDC1" font-family="Arial, sans-serif" font-size="30" font-weight="700">CAFÉ AURORA</text>
+<text x="110" y="458" fill="#D9C6B8" font-family="Arial, sans-serif" font-size="18">Especialidad · brunch · postres</text>
+</svg>

@@ -1,56 +1,79 @@
 export const catalog = [
   {
     id: 1,
-    title: "Café de origen serrano",
-    category: "productos",
-    location: "Vereda La Esperanza",
-    description: "Lote artesanal tostado en pequeñas cantidades, ideal para vitrinas locales y catálogos de emprendimiento.",
-    tags: ["café", "artesanal", "portafolio"],
-    image: "img/item-cafe.svg"
+    title: "Espresso doble",
+    category: "calientes",
+    location: "Barra principal",
+    price: "$8.500",
+    note: "Perfil intenso con crema densa y notas de cacao.",
+    description: "Un espresso corto, elegante y balanceado para empezar la mañana con carácter.",
+    tags: ["espresso", "intenso", "crema"],
+    image: "img/item-espresso.png"
   },
   {
     id: 2,
-    title: "Ruta ecológica guiada",
-    category: "servicios",
-    location: "Sendero Alto Verde",
-    description: "Experiencia turística con acompañamiento local, pensada para promocionar territorio y cultura comunitaria.",
-    tags: ["turismo", "guía", "naturaleza"],
-    image: "img/item-ruta.svg"
+    title: "Cappuccino de vainilla",
+    category: "calientes",
+    location: "Mesa de especialidad",
+    price: "$10.500",
+    note: "Espuma sedosa con un toque dulce y aromático.",
+    description: "Clásico reconfortante con leche texturizada y un remate sutil de vainilla.",
+    tags: ["cappuccino", "vainilla", "latte-art"],
+    image: "img/item-cappuccino.png"
   },
   {
     id: 3,
-    title: "Mercado campesino semanal",
-    category: "eventos",
-    location: "Parque central",
-    description: "Espacio de encuentro para productores, estudiantes y visitantes, con exhibición de alimentos y artesanías.",
-    tags: ["mercado", "evento", "comunidad"],
-    image: "img/item-mercado.svg"
+    title: "V60 de origen",
+    category: "filtrados",
+    location: "Métodos manuales",
+    price: "$11.000",
+    note: "Taza limpia, floral y muy aromática.",
+    description: "Preparación filtrada para quienes disfrutan sabores definidos y una extracción precisa.",
+    tags: ["filtrado", "origen", "limpio"],
+    image: "img/item-v60.png"
   },
   {
     id: 4,
-    title: "Diseño de marca para emprendedores",
-    category: "servicios",
-    location: "Aula digital",
-    description: "Servicio de acompañamiento básico para identidad visual, piezas promocionales y contenido web.",
-    tags: ["branding", "diseño", "emprendimiento"],
-    image: "img/item-diseno.svg"
+    title: "Cold brew tonic",
+    category: "frias",
+    location: "Barra fría",
+    price: "$12.500",
+    note: "Refrescante, cítrico y perfecto para tardes largas.",
+    description: "Cafeína suave con burbujas, hielo y un perfil fresco que invita a repetir.",
+    tags: ["frío", "tonic", "refrescante"],
+    image: "img/item-coldbrew.png"
   },
   {
     id: 5,
-    title: "Huerta escolar demostrativa",
-    category: "productos",
-    location: "Institución educativa",
-    description: "Proyecto pedagógico con producción local, aprendizaje ambiental y posibilidad de difusión digital.",
-    tags: ["huerta", "escuela", "sostenible"],
-    image: "img/item-huerta.svg"
+    title: "Croissant de almendra",
+    category: "reposteria",
+    location: "Vitrina de repostería",
+    price: "$8.000",
+    note: "Mantequilla, textura hojaldrada y relleno delicado.",
+    description: "Pieza de repostería dorada y crujiente, ideal para acompañar café de la casa.",
+    tags: ["repostería", "almendra", "desayuno"],
+    image: "img/item-croissant.png"
   },
   {
     id: 6,
-    title: "Festival cultural de la montaña",
-    category: "eventos",
-    location: "Casa de la cultura",
-    description: "Actividad para promover danza, música, gastronomía y participación juvenil mediante una web atractiva.",
-    tags: ["cultura", "festival", "juventud"],
-    image: "img/item-festival.svg"
+    title: "Cheesecake de frutos rojos",
+    category: "postres",
+    location: "Pastelería fina",
+    price: "$13.500",
+    note: "Cremoso, fresco y con contraste de fruta.",
+    description: "Postre suave con base crocante y una terminación vibrante de frutas rojas.",
+    tags: ["postre", "cremoso", "frutos rojos"],
+    image: "img/item-cheesecake.png"
+  },
+  {
+    id: 7,
+    title: "Brunch de la casa",
+    category: "desayunos",
+    location: "Salón principal",
+    price: "$24.000",
+    note: "Completo, equilibrado y pensado para compartir.",
+    description: "Una propuesta generosa con café, panadería, proteína y acompañamientos frescos.",
+    tags: ["brunch", "huevo", "compartir"],
+    image: "img/item-brunch.png"
   }
 ];

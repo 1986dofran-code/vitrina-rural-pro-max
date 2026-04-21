@@ -1,0 +1,27 @@
+<svg width="640" height="400" viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#253640"/>
+    <stop offset="1" stop-color="#48606A"/>
+  </linearGradient>
+</defs>
+<rect width="640" height="400" rx="28" fill="url(#bg)"/>
+<circle cx="532" cy="74" r="42" fill="#F6DDC1" fill-opacity="0.08"/>
+<circle cx="110" cy="90" r="58" fill="#F6DDC1" fill-opacity="0.08"/>
+<rect x="48" y="56" width="544" height="288" rx="24" fill="#102028" fill-opacity="0.28" stroke="#F6DDC1" stroke-opacity="0.12"/>
+<rect x="198" y="110" width="144" height="214" rx="24" fill="#EAF4F7" fill-opacity="0.08" stroke="#F6DDC1" stroke-opacity="0.12"/>
+<rect x="220" y="130" width="100" height="174" rx="18" fill="#102028" fill-opacity="0.18" stroke="#F6DDC1" stroke-opacity="0.1"/>
+<path d="M238 154H302" stroke="#D59A63" stroke-width="8" stroke-linecap="round"/>
+<path d="M234 186H306" stroke="#F6DDC1" stroke-opacity="0.8" stroke-width="8" stroke-linecap="round"/>
+<path d="M240 218H300" stroke="#F6DDC1" stroke-opacity="0.6" stroke-width="8" stroke-linecap="round"/>
+<circle cx="252" cy="168" r="10" fill="#F6DDC1"/>
+<circle cx="288" cy="208" r="10" fill="#F6DDC1"/>
+<circle cx="268" cy="248" r="10" fill="#F6DDC1"/>
+<path d="M374 122C392 142 400 162 400 188C400 244 358 284 302 284H382C412 284 436 260 436 230V170C436 146 418 126 394 120L374 122Z" fill="#F6DDC1" fill-opacity="0.08" stroke="#F6DDC1" stroke-opacity="0.12"/>
+<path d="M454 250C454 224 474 206 500 206C526 206 546 224 546 250C546 274 526 292 500 292C474 292 454 274 454 250Z" fill="#EAF4F7" fill-opacity="0.08" stroke="#F6DDC1" stroke-opacity="0.14"/>
+<path d="M478 248L500 224L522 248L500 272L478 248Z" fill="#F6DDC1" fill-opacity="0.88"/>
+<circle cx="500" cy="250" r="6" fill="#D59A63"/>
+<path d="M482 206C478 198 478 192 482 184" stroke="#F6DDC1" stroke-width="5" stroke-linecap="round"/>
+<path d="M520 206C516 198 516 192 520 184" stroke="#F6DDC1" stroke-width="5" stroke-linecap="round"/>
+<text x="48" y="360" fill="#F6DDC1" font-family="Arial, sans-serif" font-size="28" font-weight="700">COLD BREW TONIC</text>
+</svg>

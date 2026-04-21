@@ -1,30 +1,17 @@
-# Vitrina Rural Plus
+# Café Aurora
 
-Proyecto web avanzado, visual y totalmente editable para estudiantes que necesitan practicar **modificación de páginas existentes, personalización visual, ajuste de scripts y pruebas funcionales**.
+Sitio web editable para una cafetería de especialidad con menú destacado, imágenes elegantes, reservas y una presentación más profesional.
 
-## Objetivo
-Este proyecto fue creado para que el estudiante pueda:
-- abrir una base real en Visual Studio Code;
-- entender su estructura;
-- modificar contenido, estilos y funciones;
-- realizar pruebas;
-- corregir errores;
-- y subir el resultado a GitHub como pieza de portafolio.
-
-## Tecnologías
-- HTML5
-- CSS3
-- JavaScript ES Modules
-
-## Funcionalidades destacadas
+## Qué incluye
 - navegación responsive;
 - buscador dinámico;
 - filtros por categoría;
 - tarjetas renderizadas con JavaScript;
-- modal con detalle de cada iniciativa;
+- modal con detalle de cada preparación;
+- galería visual premium;
 - contadores animados;
-- formulario con validación;
-- estructura lista para repositorio profesional.
+- formulario de reservas y pedidos;
+- estructura limpia para personalizar.
 
 ## Estructura del proyecto
 ```bash
@@ -38,38 +25,41 @@ vitrina-rural-pro-max/
 ├── data/
 │   └── catalog.js
 ├── img/
-│   ├── hero-illustration.svg
-│   ├── item-cafe.svg
-│   ├── item-ruta.svg
-│   ├── item-mercado.svg
-│   ├── item-diseno.svg
-│   ├── item-huerta.svg
-│   └── item-festival.svg
-├── docs/
-│   └── guia-mejoras.md
-└── evidencias/
-    └── .gitkeep
+│   ├── hero-cafe.png
+│   ├── item-espresso.png
+│   ├── item-cappuccino.png
+│   ├── item-v60.png
+│   ├── item-coldbrew.png
+│   ├── item-croissant.png
+│   ├── item-cheesecake.png
+│   └── item-brunch.png
+├── tools/
+│   └── generate_cafe_images.py
+└── docs/
+    └── guia-mejoras.md
 ```
 
 ## Cómo ejecutar
-1. Descomprime la carpeta.
-2. Ábrela en Visual Studio Code.
-3. Ejecuta `index.html` con Live Server o ábrelo directamente en el navegador.
+1. Abre la carpeta en Visual Studio Code.
+2. Ejecuta `index.html` con Live Server o ábrelo directamente en el navegador.
+3. Revisa la consola del navegador cuando envíes el formulario.
 
-## Ideas de personalización
-- cambiar el tema a restaurante, cafetería, feria, tienda o institución;
-- reemplazar imágenes y textos;
-- agregar nuevas tarjetas en `data/catalog.js`;
-- ajustar colores globales en `:root` dentro de `styles.css`;
-- cambiar reglas del formulario en `app.js`.
+## Cómo personalizar rápido
+1. Cambia los textos principales en `index.html`.
+2. Modifica el menú en `data/catalog.js`.
+3. Ajusta colores, tipografías y layout en `css/styles.css`.
+4. Cambia las reglas del formulario en `js/app.js`.
+5. Reemplaza las imágenes PNG dentro de `img/`.
 
-## Recomendación para portafolio
-Cuando subas este proyecto a GitHub, agrega:
-- capturas de pantalla;
-- explicación de qué cambiaste;
-- nombres de autores;
-- mejoras futuras.
+## Ideas de mejora
+- agregar más bebidas o postres;
+- crear una versión oscura y otra clara;
+- conectar el formulario con WhatsApp o un backend;
+- añadir testimonios de clientes;
+- incluir una galería de fotos real;
+- preparar una versión para brunch, café de autor o panadería.
 
 ## Autoría sugerida
-- Nombre del estudiante 1
-- Nombre del estudiante 2
+- Mallerly Quintana
+- Yesica Velez
+- Doralba franco

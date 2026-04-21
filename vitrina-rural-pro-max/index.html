@@ -3,25 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Vitrina Rural Plus: proyecto web interactivo para portafolio estudiantil, con filtros, búsqueda, modal, estadísticas y formulario validado." />
-  <title>Vitrina Rural Plus</title>
+  <meta name="description" content="Café Aurora: cafetería de especialidad con menú destacado, imágenes elegantes, reservas y una experiencia visual premium." />
+  <title>Café Aurora</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
   <div class="page-shell">
     <header class="topbar">
       <a href="#inicio" class="brand">
-        <span class="brand__mark">VR+</span>
+        <span class="brand__mark">CA</span>
         <div>
-          <strong>Vitrina Rural Plus</strong>
-          <small>Proyecto de portafolio web</small>
+          <strong>Café Aurora</strong>
+          <small>Cafetería de especialidad</small>
         </div>
       </a>
 
-      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
@@ -29,111 +29,191 @@
 
       <nav class="nav" id="mainNav">
         <a href="#inicio">Inicio</a>
-        <a href="#catalogo">Catálogo</a>
-        <a href="#estadisticas">Impacto</a>
-        <a href="#agenda">Agenda</a>
-        <a href="#contacto">Contacto</a>
+        <a href="#galeria">Galería</a>
+        <a href="#menu">Menú</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#reserva">Reserva</a>
       </nav>
     </header>
 
     <main>
       <section class="hero" id="inicio">
         <div class="hero__content">
-          <span class="badge">Semana 7 · Modificación, personalización y ajuste</span>
-          <h1>Una vitrina digital lista para estudiar, personalizar, ejecutar y mostrar en GitHub.</h1>
+          <span class="badge">Cafetería de especialidad · brunch · postres artesanales</span>
+          <h1>Café de especialidad, pastelería fresca y una pausa que se siente bien.</h1>
           <p>
-            Este proyecto fue diseñado para que los estudiantes no solo vean código, sino que lo entiendan,
-            lo modifiquen, lo prueben y lo conviertan en una pieza sólida de portafolio.
+            En Café Aurora cuidamos el grano, el servicio y el ambiente para que cada visita se sienta cálida,
+            moderna y memorable. Ideal para desayunos, trabajo tranquilo, encuentros y reservas de fin de semana.
           </p>
 
           <div class="hero__actions">
-            <a href="#catalogo" class="btn btn--primary">Explorar catálogo</a>
-            <a href="#docs" class="btn btn--ghost">Ver guía técnica</a>
+            <a href="#menu" class="btn btn--primary">Ver menú</a>
+            <a href="#reserva" class="btn btn--ghost">Reservar mesa</a>
           </div>
 
           <ul class="hero__features">
-            <li>HTML semántico y organizado</li>
-            <li>CSS moderno, responsive y editable</li>
-            <li>JavaScript con filtros, modal y validación</li>
+            <li>Granos seleccionados</li>
+            <li>Pastelería del día</li>
+            <li>Pedidos para llevar</li>
           </ul>
         </div>
 
         <div class="hero__visual">
           <div class="hero-card glass">
-            <h2>Panel rápido</h2>
+            <h2>Barra rápida</h2>
             <div class="hero-stats">
               <article>
                 <strong id="statProducts">0</strong>
-                <span>Iniciativas</span>
+                <span>Preparaciones</span>
               </article>
               <article>
                 <strong id="statCategories">0</strong>
                 <span>Categorías</span>
               </article>
               <article>
-                <strong id="statEvents">4</strong>
-                <span>Eventos</span>
+                <strong>100%</strong>
+                <span>Hecho a mano</span>
               </article>
             </div>
             <p>
-              Personaliza tarjetas, cambia colores, reemplaza datos y adapta el diseño a tu contexto real:
-              cafetería, feria campesina, restaurante, emprendimiento o institución.
+              Una base visual con tipografía editorial, tonos cálidos e imágenes pensadas para mostrar una
+              cafetería premium de forma clara y elegante.
             </p>
           </div>
-          <img src="img/hero-illustration.svg" alt="Ilustración de una vitrina digital rural" class="hero__image" />
+          <img src="img/hero-cafe.png" alt="Interior ilustrado de una cafetería de especialidad" class="hero__image" />
         </div>
       </section>
 
-      <section class="section" id="catalogo">
+      <section class="section section--gallery" id="galeria">
         <div class="section__header">
           <div>
-            <span class="eyebrow">Catálogo interactivo</span>
-            <h2>Explora iniciativas destacadas</h2>
-            <p>Usa el buscador y los filtros para navegar por productos, servicios y experiencias.</p>
+            <span class="eyebrow">Galería visual</span>
+            <h2>Imágenes que elevan la experiencia</h2>
+            <p>
+              Un mosaico pensado para que la cafetería se vea más premium, con una mezcla de ambiente,
+              bebidas y postres destacados.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card--hero">
+            <img src="img/hero-cafe.png" alt="Interior acogedor de Café Aurora" />
+            <figcaption>
+              <strong>Ambiente principal</strong>
+              <span>La barra, la luz cálida y el espacio pensado para quedarse.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card--wide">
+            <img src="img/item-espresso.png" alt="Espresso doble servido en una taza elegante" />
+            <figcaption>
+              <strong>Espresso doble</strong>
+              <span>Un clásico con presencia, ideal para abrir el menú.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="img/item-cappuccino.png" alt="Cappuccino con espuma suave y arte latte" />
+            <figcaption>
+              <strong>Cappuccino</strong>
+              <span>Foam sedoso y una presentación limpia.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="img/item-croissant.png" alt="Croissant de almendra recién horneado" />
+            <figcaption>
+              <strong>Croissant</strong>
+              <span>Repostería fresca para acompañar el café.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="img/item-cheesecake.png" alt="Cheesecake de frutos rojos servido con estilo" />
+            <figcaption>
+              <strong>Cheesecake</strong>
+              <span>Un postre fino para cerrar la visita.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="img/item-brunch.png" alt="Brunch completo servido en una mesa de cafetería" />
+            <figcaption>
+              <strong>Brunch de la casa</strong>
+              <span>La opción ideal para compartir y volver.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="img/item-coldbrew.png" alt="Cold brew tonic servido con hielo y cítricos" />
+            <figcaption>
+              <strong>Cold brew</strong>
+              <span>Una bebida fría y fresca para tardes largas.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="img/item-v60.png" alt="Preparación V60 de origen con estilo minimalista" />
+            <figcaption>
+              <strong>V60 de origen</strong>
+              <span>Un filtrado limpio con perfil floral y preciso.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="menu">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Menú destacado</span>
+            <h2>Explora nuestra carta</h2>
+            <p>Busca bebidas calientes, frías, postres y desayunos. Cada tarjeta incluye imagen, precio y notas de sabor.</p>
           </div>
           <div class="search-panel glass">
-            <label for="searchInput" class="visually-hidden">Buscar iniciativas</label>
-            <input type="search" id="searchInput" placeholder="Buscar por nombre o categoría..." />
+            <label for="searchInput" class="visually-hidden">Buscar productos</label>
+            <input type="search" id="searchInput" placeholder="Buscar espresso, brunch o postres..." />
             <select id="categoryFilter" aria-label="Filtrar por categoría">
-              <option value="all">Todas las categorías</option>
+              <option value="all">Todo el menú</option>
             </select>
           </div>
         </div>
 
         <div class="chips" id="chipContainer"></div>
         <div class="cards-grid" id="cardsGrid"></div>
-        <p class="empty-state hidden" id="emptyState">No se encontraron resultados. Cambia el filtro o escribe otra búsqueda.</p>
+        <p class="empty-state hidden" id="emptyState">No se encontraron resultados. Ajusta el filtro o prueba otra búsqueda.</p>
       </section>
 
-      <section class="section section--accent" id="estadisticas">
+      <section class="section section--accent" id="experiencia">
         <div class="section__header">
           <div>
-            <span class="eyebrow">Impacto visual</span>
-            <h2>Indicadores del proyecto</h2>
-            <p>Estas tarjetas muestran cómo presentar información importante de manera clara y atractiva.</p>
+            <span class="eyebrow">Experiencia</span>
+            <h2>La cafetería en números</h2>
+            <p>Un resumen visual para transmitir ritmo de trabajo, calidad y consistencia en la atención.</p>
           </div>
         </div>
 
         <div class="metrics-grid">
           <article class="metric glass">
-            <span>Comunidades vinculadas</span>
+            <span>Bebidas de autor</span>
+            <strong data-counter="18">0</strong>
+            <p>Creaciones de la casa con espresso, filtrados y opciones frías.</p>
+          </article>
+          <article class="metric glass">
+            <span>Postres frescos</span>
             <strong data-counter="12">0</strong>
-            <p>Ejemplo de dato editable para adaptar el proyecto a una institución o emprendimiento.</p>
+            <p>Repostería diaria para acompañar el café sin perder frescura.</p>
           </article>
           <article class="metric glass">
-            <span>Productos visibles</span>
-            <strong data-counter="48">0</strong>
-            <p>Muestra cómo integrar información dinámica con una presentación más profesional.</p>
+            <span>Reservas semanales</span>
+            <strong data-counter="42">0</strong>
+            <p>Ideal para brunch, reuniones y mesas de trabajo compartidas.</p>
           </article>
           <article class="metric glass">
-            <span>Usuarios alcanzados</span>
-            <strong data-counter="320">0</strong>
-            <p>Útil para dar sensación de proyecto real y practicar componentes informativos.</p>
-          </article>
-          <article class="metric glass">
-            <span>Diseño adaptable</span>
+            <span>Ambiente listo</span>
             <strong>100%</strong>
-            <p>La interfaz responde a celular, tableta y computador sin necesidad de backend.</p>
+            <p>Diseño responsive, elegante y preparado para verse bien en móvil y escritorio.</p>
           </article>
         </div>
       </section>
@@ -141,75 +221,74 @@
       <section class="section" id="agenda">
         <div class="section__header">
           <div>
-            <span class="eyebrow">Agenda del territorio</span>
-            <h2>Próximos eventos</h2>
-            <p>Ejemplo de cronograma listo para adaptar a una feria, restaurante, cafetería o proyecto institucional.</p>
+            <span class="eyebrow">Agenda</span>
+            <h2>Próximos encuentros</h2>
+            <p>Actividades pensadas para una cafetería con comunidad: catas, brunch y música en vivo.</p>
           </div>
         </div>
 
         <div class="timeline">
           <article class="timeline__item">
-            <span class="timeline__date">12 Ago</span>
+            <span class="timeline__date">05 Jun</span>
             <div>
-              <h3>Feria de productos artesanales</h3>
-              <p>Espacio para mostrar emprendimientos, alimentos y soluciones creadas por la comunidad.</p>
+              <h3>Cata de métodos</h3>
+              <p>Comparte perfiles de sabor y aprende a diferenciar espresso, V60 y cold brew.</p>
             </div>
           </article>
           <article class="timeline__item">
-            <span class="timeline__date">16 Ago</span>
+            <span class="timeline__date">12 Jun</span>
             <div>
-              <h3>Taller de fotografía para catálogo</h3>
-              <p>Aprende a preparar imágenes más atractivas para tarjetas, banners y portafolios web.</p>
+              <h3>Brunch de domingo</h3>
+              <p>Una jornada pensada para mesas grandes, familia y platos para compartir.</p>
             </div>
           </article>
           <article class="timeline__item">
-            <span class="timeline__date">21 Ago</span>
+            <span class="timeline__date">19 Jun</span>
             <div>
-              <h3>Demostración de proyecto estudiantil</h3>
-              <p>Presentación de repositorios, README, evidencias de pruebas y explicación de mejoras.</p>
+              <h3>Noche de café y vinilos</h3>
+              <p>Un ambiente íntimo para disfrutar música suave, postres y bebidas especiales.</p>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="section docs-section" id="docs">
+      <section class="section" id="nosotros">
         <div class="section__header">
           <div>
-            <span class="eyebrow">Guía incluida</span>
-            <h2>Qué trae este proyecto</h2>
-            <p>La carpeta también incluye una mini guía para que el estudiante sepa qué modificar y cómo probar.</p>
+            <span class="eyebrow">Nuestra casa</span>
+            <h2>Detalles que hacen volver</h2>
+            <p>Más que una carta bonita: una experiencia coherente desde el grano hasta el ambiente.</p>
           </div>
         </div>
 
         <div class="docs-grid">
           <article class="doc-card glass">
-            <h3>README profesional</h3>
-            <p>Explica objetivo, tecnologías, estructura, funcionalidades y pasos de ejecución.</p>
+            <h3>Grano seleccionado</h3>
+            <p>Trabajamos con perfiles equilibrados, notas dulces y preparaciones consistentes.</p>
           </article>
           <article class="doc-card glass">
-            <h3>Guía de mejora</h3>
-            <p>Incluye ideas de personalización, lista de cambios sugeridos y checklist técnico.</p>
+            <h3>Repostería diaria</h3>
+            <p>Croissants, tartas y opciones para acompañar el café con textura y frescura.</p>
           </article>
           <article class="doc-card glass">
-            <h3>Proyecto listo para GitHub</h3>
-            <p>Las carpetas están organizadas para que se vea más serio, claro y defendible.</p>
+            <h3>Espacio para quedarse</h3>
+            <p>Mesas cómodas, buena iluminación y un ritmo ideal para conversar o trabajar.</p>
           </article>
         </div>
       </section>
 
-      <section class="section contact-section" id="contacto">
+      <section class="section contact-section" id="reserva">
         <div class="contact-layout">
           <div>
-            <span class="eyebrow">Contacto y validación</span>
-            <h2>Formulario con validación en JavaScript</h2>
+            <span class="eyebrow">Reserva y pedidos</span>
+            <h2>Reserva tu mesa o solicita tu servicio</h2>
             <p>
-              Esta sección permite practicar manejo del DOM, captura de datos, mensajes de error,
-              confirmación de envío y revisión en consola.
+              Escríbenos para una reserva, un pedido para llevar, un brunch de grupo o un evento privado.
             </p>
             <ul class="contact-points">
-              <li>Valida nombre, correo, teléfono y categoría.</li>
-              <li>Muestra mensajes claros al usuario.</li>
-              <li>Es fácil de adaptar a inscripciones, pedidos o reservas.</li>
+              <li>Reservas para desayunos y brunch.</li>
+              <li>Pedidos para llevar con atención rápida.</li>
+              <li>Eventos privados, catas y catering para grupos.</li>
             </ul>
           </div>
 
@@ -233,26 +312,33 @@
                 <small class="error" id="errorPhone"></small>
               </div>
               <div>
-                <label for="interest">Interés principal</label>
-                <select id="interest" name="interest">
-                  <option value="">Selecciona una opción</option>
-                  <option value="productos">Productos</option>
-                  <option value="servicios">Servicios</option>
-                  <option value="eventos">Eventos</option>
-                  <option value="alianzas">Alianzas</option>
-                </select>
-                <small class="error" id="errorInterest"></small>
+                <label for="guests">Personas</label>
+                <input type="number" id="guests" name="guests" min="1" max="20" placeholder="2" />
+                <small class="error" id="errorGuests"></small>
               </div>
             </div>
 
             <div class="form-row">
+              <label for="service">Tipo de solicitud</label>
+              <select id="service" name="service">
+                <option value="">Selecciona una opción</option>
+                <option value="reserva">Reserva de mesa</option>
+                <option value="pedido">Pedido para llevar</option>
+                <option value="brunch">Brunch de grupo</option>
+                <option value="evento">Evento privado</option>
+                <option value="catering">Catering</option>
+              </select>
+              <small class="error" id="errorService"></small>
+            </div>
+
+            <div class="form-row">
               <label for="message">Mensaje</label>
-              <textarea id="message" name="message" rows="4" placeholder="Cuéntanos qué deseas adaptar o mejorar en este proyecto"></textarea>
+              <textarea id="message" name="message" rows="4" placeholder="Cuéntanos qué necesitas reservar o pedir"></textarea>
               <small class="error" id="errorMessage"></small>
             </div>
 
             <button type="submit" class="btn btn--primary btn--full">Enviar solicitud</button>
-            <p class="form-success hidden" id="formSuccess">Formulario enviado correctamente. Revisa la consola para ver los datos simulados.</p>
+            <p class="form-success hidden" id="formSuccess">Solicitud enviada correctamente. Revisa la consola para ver el resumen.</p>
           </form>
         </div>
       </section>
@@ -260,22 +346,22 @@
 
     <footer class="footer">
       <div>
-        <strong>Vitrina Rural Plus</strong>
-        <p>Proyecto base premium para práctica, mejora y portafolio estudiantil.</p>
+        <strong>Café Aurora</strong>
+        <p>Cafetería de especialidad pensada para una presencia digital elegante y clara.</p>
       </div>
       <div>
-        <span>Archivos incluidos</span>
-        <p>index.html · styles.css · app.js · data.js · README · guía técnica</p>
+        <span>Archivos clave</span>
+        <p>index.html · css/styles.css · js/app.js · data/catalog.js · img/*.png</p>
       </div>
       <div>
         <span>Listo para adaptar</span>
-        <p>Cafetería, tienda, restaurante, feria, turismo, emprendimiento o institución.</p>
+        <p>Café de especialidad, brunch, postres, reservas y pedidos para llevar.</p>
       </div>
     </footer>
   </div>
 
   <dialog class="modal" id="detailModal">
-    <button class="modal__close" id="closeModal" aria-label="Cerrar detalle">×</button>
+    <button type="button" class="modal__close" id="closeModal" aria-label="Cerrar detalle">×</button>
     <div class="modal__content" id="modalContent"></div>
   </dialog>
 
